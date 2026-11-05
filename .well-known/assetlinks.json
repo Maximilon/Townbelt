@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "townbelt.android",
+      "sha256_cert_fingerprints": [
+        "AD:35:68:4C:4E:95:11:F4:0A:EE:90:A2:4A:4B:EC:C5:2D:F2:6B:EC:43:F3:5C:6C:D3:3F:56:CC:84:CB:D6:3E",
+        "32:F7:C0:C7:6A:AE:7C:5C:BA:86:93:F1:61:2D:07:67:BF:19:46:2A:EC:2B:55:6F:0B:9C:B2:5C:75:69:8B:60"
+      ]
+    }
+  }
+]
